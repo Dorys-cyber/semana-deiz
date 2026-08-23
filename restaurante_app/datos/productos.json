@@ -1,0 +1,8 @@
+[
+    {
+        "id_producto": 1,
+        "nombre": "Hamburguesa",
+        "precio": 8.5,
+        "categoria": "Comida"
+    }
+]
